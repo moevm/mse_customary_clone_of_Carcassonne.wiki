@@ -1,1 +1,1 @@
-![](https://github.com/moevm/mse_customary_clone_of_Carcassonne/blob/master/UI.png)
+![](https://github.com/moevm/mse_customary_clone_of_Carcassonne/blob/master/docs/UI.png)
